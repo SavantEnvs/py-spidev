@@ -1,0 +1,7 @@
+project: savantenvs/py-spidev
+target: fuzz_spidev
+
+cmds:
+  - cmd: /mayhem/fuzz_spidev
+    libfuzzer: true
+    timeout: 5
